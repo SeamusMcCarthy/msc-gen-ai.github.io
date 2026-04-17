@@ -1,2 +1,4 @@
 # msc-gen-ai.github.io
 Landing page for MSc 
+
+This research investigates the demographic disparities influencing Generative AI adoption within the software testing community, specifically within high-pressure Agile environments. While software engineers rapidly integrate AI to accelerate output, evidence suggests that testing teams—often featuring different demographic profiles—may face an uneven adoption rate that risks creating a quality-velocity bottleneck. By examining factors such as age, gender, and role type, this study identifies the psychological and organizational barriers preventing testers from leveraging AI for tasks like test data generation and bug reporting. The project aims to deliver a strategic framework for AI diversity, providing organizations with the tools and training roadmaps needed to bridge the gap.
