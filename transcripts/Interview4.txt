@@ -1,0 +1,137 @@
+05:29 Host: Yeah, so it's just to quite extent generative AI has kind of vented your daily
+05:34 Interviewee #4: yeah
+05:34 Host: gonna flow.
+05:37 Interviewee #4: It's a good it would be in half a true last year kind of them. So they set up an AIG and for some reason they think it's soyworth the government now here to Solitude that so they said open a team and then they took overall projects which is going to get pitched with automation. You know sort of thing between them, but I think the end towards halfway through last year. We got access to code boiler internal modules. I think personally then I probably would have started using chachi myself. Yeah, so did a lot of work we serve through that was it even before and a blessing winter mid last year for the to work anyway.
+06:15 Host: Okay, um it is that mostly just engineering or do you use it for like admin tasks as well like data generation documentation.
+06:23 Interviewee #4: test automations, yeah
+06:26 Host: okay so, what's your what's your perspective on the overall impact that it can have on like there's productivity and Efficiency
+06:38 Interviewee #4: I find a good I find this it's like the cloud component when cloud computing came in yeah, it's all hype so even before we start to use nothing Tracy was the kind of main thing before that we used to get companies coming you know pitching or we have a actually did a student in Dubai She's six years ago 7 years ago and they had products anyway ao you know like the screen record. You know and what they oh yeah. It was all going on then, but only like since last year was really kicked it so I think yeah underneath all the you know the hype it is very valuable perspective like so we're Java health space intelligent the ball by it as open of a whole bid assistant find a good for day to days. They tasks like code and may have no we've got a legacy projects helps. You gonna take into me know the more things so that could think but it was a lot of Hive where you can get junior people to use it and you know and there were all this so government things a lot of contracts to try and save money they think they are just replace ahead of themselves here. I know if the push back. You know and do work on a saying like.
+07:42 Host: yeah
+07:45 Interviewee #4: It helps an engineer working or it doesn't replace an engineer of High School need to know you have to stand over and I think we've just been saying the last six months. We probably just that's called my common approach network common answer to it from others that just like nowhere has six months ago, but here I think then the people at the top then want to see AI you can see that on LinkedIn Yeti the ceos wherever version in the government they want to see results.
+08:12 Interviewee #4: So then people introducing it then I've been pushed to give fast answers. You know fast results of it's not wash you know it's oversold again like but the
+08:22 Host: That's that's been a common theme and the interview so far is like push from
+08:23 Interviewee #4: person working it's good like. you know
+08:30 Host: above to we have to be seen to be you know Keeping Up with the job.
+08:33 Interviewee #4: exactly
+08:36 Host: Okay so question three then is about kind of effort expectancy so did you find it was much of a learning curve when you started adopting these tools.
+08:44 Interviewee #4: Yeah, so the first time I got cope, but it's so we like I said we essentially team and I think they're all junior. They're probably straight out of college. You don't have experience so you're just getting cold and I was like what you want me to do this. So that was a member that was before so even then like down the road to these models that you didn't know what they were reading you know where we're going to get in their answers from when you get random different answers, so you know we're I'm more used to doing what I know. Yeah, you know so this was kind of a you have to know I don't know George Elk once so yeah that took a while and that was even hard to explain no because again people think are you know it's going to do to work for you, so yeah, but even using the chachi B personally too you get to kind of more acquainted with adults. You couldn't know you know what's good that much not like but like I've been calling out actually so probably used AI probably a year before I be calling out like the train the models themselves not just be using these public models where the good at the code, but they don't know what you do today today.
+09:45 Interviewee #4: You know we've a very legacy system of say that you can train them on them. You'd be winded you know because released weird stuff quite understand Reloaded again today like guys this that we're going to particip databases tone teacher
+09:54 Host: yeah
+10:00 Interviewee #4: to be a scripts. You know they can reload school and set up so not really real time. And then a few people probably know that and if you can get AI to kind of shed some light on that you know you'll be winning like but it was a bit tricky it started.
+10:16 Host: Okay, so how much gem do you feel kind of and this question? I think is I think I know what answer is going to be already, but it's a kind of a question from the original 2003 model so it's slightly out of touch. I think so, how much do you feel like industry trends or peer pressure gonna drove the AI adoption? Is it going to
+10:38 Interviewee #4: Cloud was to take me and Amazon reminds me that you know there's a lot of like you can say AI was already there. I wonder for years to get me and now. It's just all four front and so on the news and the tickets are big big thing like yeah going back to the ceos and example like those pushed. They don't even know what they want yet this want to hear people using the tend to say like. Oh, yeah, I use that like jumped on no way but I don't know who did that answer.
+11:10 Host: Yeah, yeah that seems to be the common thing is that it's almost you know
+11:10 Interviewee #4: Yeah.
+11:14 Host: there's almost no option. No, it's like you're if you're not using it. You're
+11:16 Interviewee #4: what
+11:18 Host: already kind of you're already behind.
+11:20 Interviewee #4: Yeah, and then yeah all trying to you our okay without that everybody else's but I think a lot of people are lying about like we were even told you know I was working on wanting to do basically automation, but it would say just me kind of line manager that other teams of great stuff don't noise can I get the local version you know cuz nobody's showed me anything and then we had two months later like I was probably not washed. You don't know nobody has that smell like that going on this is a networking area but we say it's it's common. I guess a lot of oversell again like with the proof.
+11:54 Host: Yeah, yeah.
+11:56 Interviewee #4: That goes right.
+11:58 Host: I'm so do you think gonna it's a nice day kind of follow-on question so like what do you think the role of organizational support then for Jenny adoptions like should it be like strong policy training?
+12:12 Interviewee #4: yeah But because it's so new it's hard to train people you know that's the way I felt like I had to push back saying this my first time doing this you know I'm used to doing you know give me a job to build something. I'll do it. You know I've be comfortable where this is I'm going to unknown things so yeah who's going to train you on this you know so that has to be kind of phase two you know go ahead. We're gonna scratching it at the surface for now like but here's another thing too even the six months over a cold pilot the plugin was changing every day. You know not every day, but you know evolved in very fast then the models were changed. So how can you even you know it's going so fast. How can you even
+12:51 Host: about
+12:51 Interviewee #4: pregnant? You know that's an interesting that's going to trip itself up soon. I
+12:52 Host: like yeah
+12:55 Interviewee #4: think to
+12:57 Host: I'm making no. focus on this okay question 6 answer this is moving on to the trust and I've had a variety of answers to this question what we were what would you be about like the
+13:13 Interviewee #4: this question
+13:17 Host: reliability of AI generator outputs like where would your trust end when you're using gelia?
+13:29 Interviewee #4: Well, you have to review everything to me. It's just like having someone on your team. That's kind of handy is lots of stuff. You don't blindly you know if you do a Marge request from someone else's help your responsible you know so you don't blindly trust it. Yeah, so you will get you if you do.
+13:50 Host: yeah
+13:52 Interviewee #4: So, what's the deal trusted for advice? That's about if it's you know.
+13:56 Host: yeah, but would you like a I going all go like gave me it all the you know here's all the pipeline results and the Test suite results and all that would you trust it to make it go and I'll go or
+14:08 Interviewee #4: I've never done that give me so no like and you have to have like an evening if your own tests, you'd have to trust your own tests. You'd have to be comfortable with it. So no not as of now you have to have that in practice like a few times that's going yeah.
+14:23 Host: That seems to be the consensus ever seems to be happy to let it do the engineering side of things and but when it comes to you know real world decision. It's it does seem to be like this is where the humans steps back in.
+14:33 Interviewee #4: So, yeah. Yeah, if you do crossline like where does that stop then like you know?
+14:42 Host: Yeah, I mean I'm saying I haven't had a chance to play around with too much but I have seen like demos of like. You'd have a test suite and the Asian will review the pr and select the tests that need to be exoded wouldn't run the full speed but it would select just based on the core that are changed select the ones to run and then obviously take a decision after and it was like okay. That's even that might be a level of trust too far for me.
+15:04 Interviewee #4: but These demos like you know. It's just such a sales pitch behind it. I'm very skeptical of everything you know you have to take for a spin yourself if you don't on your own you know your own projects your own code to see like you have to know you know to see yeah. It depends. Who've shown that I don't know but
+15:23 Host: yeah, like I suppose if we've had a chance to try in a few times and saw that it
+15:24 Interviewee #4: he's new in.
+15:29 Host: was making the right year I suppose but wouldn't you probably wouldn't jump
+15:30 Interviewee #4: yeah
+15:31 Host: straight in and
+15:32 Interviewee #4: so especially if that's the
+15:39 Host: Next next one was hitonic motivation so how much do the when you're kind of playing around with an AI how much is the innovation Factor is that a kind of a does that interest you or does it you find this a basic kind of intimidating?
+15:52 Interviewee #4: No, you have to like don't you ever known again you have to kind of get into stuff in there, so yeah, no I like I said for the first few years or a hearing all these mocktails the aoi Jimmy so this one's got a triggered my interest that actually finally you know you get something back from it and you can see it. So yeah. Not you would be actually remembering Jesus in rhino about 10 years ago would last a day. I was going to replace automation testing it was divided by that. I was like all right. I took a few okay for a while. You know and the tickets if they replace us. They're gonna replace development to no sooner than ourselves project had never really Compares posh. It's getting closer in the
+16:40 Host: What are the previous interviews was a guy made a point he said it's it's funny. He was like software engineers. Will tell you that AI we replace testers will
+16:48 Interviewee #4: Yeah, it's perfect.
+16:50 Host: say it'll replace offer engineers because neither really knows the nuance of the others are all but yeah sure we'll make it as long as we can anyway.
+17:02 Interviewee #4: Yeah, should we learn how music do I what did you say that you haven't have you used pilot much like I said.
+17:07 Host: We we don't actually have a kind of a chord editor assistant. We just have Gemini so we use Gemini for like we're even using it for the interview process.
+17:13 Interviewee #4: I
+17:17 Host: So we when we get a batch of CVs and we have a what's called a jam and Gemini so
+17:17 Interviewee #4: yeah
+17:23 Host: it's like it's almost like a context you can.
+17:26 Interviewee #4: Another job saying that LinkedIn then you trust that you do.
+17:30 Host: It's it's unbelievable because we put in you know things about like we look at how long people have been in the roles the skill set are they you know kind of proximity to the office like if there are open donegals or you know to not doing three days a week you know in the office and then kind of rank them on that and
+17:47 Interviewee #4: yeah
+17:49 Host: it is surprisingly accurate but you could you can just store that as a context so next time. Might only need to do is just drop in and like the next batch of CVs and it'll even rank them against the previous.
+17:59 Interviewee #4: There's all Gemini on the Google platform like is it.
+18:02 Host: Yeah, so like we wouldn't like we wouldn't obviously you know 100% go with that like we would still go in with you. Just thinking I got is that sometimes those hallucinate it, does you know pick skills that aren't even in the CV or you know it gets employment tenure incorrect so we do review them, but as a first pass. It's it's pretty. Yeah, but like we have ones for if we want to create test
+18:19 Interviewee #4: Exactly very good.
+18:26 Host: cases of gear story if we want to create bugs in the right templates. We have gems for all of that kind of stuff so it's yeah.
+18:33 Interviewee #4: Yeah, so that's it's under that admin. So it's very good.
+18:35 Host: And then we can still like even for coding then we can kind of you know obviously just copy the snippet that we want and but what I've been playing around with was I don't know if you use playwright for front end automation.
+18:46 Interviewee #4: It did for I was for a few years now, but I did the playwright for that test actually.
+18:52 Host: All right all the take on yeah, so playwright has three ages so what you can do is if you install a player right into the code base it can scan the code base and write the test cases as an English then the next agent takes the English test cases generates JavaScript and then the last runs them and fixes the ones that are broken so sorry.
+19:12 Interviewee #4: itself is a
+19:17 Host: So, I'm trying to get time to kind of play around with that just to see you know like even even if it isn't perfect can I get us some of the way?
+19:25 Interviewee #4: Our places like you know an enterprise government really even we don't touch the gear we only use it you get me so we can play stuff like that. You know it's more just our own thing okay tells and things you can do then in a week alone like you know if you if the imagination.
+19:43 Host: Yeah, I had a bash off and I know I didn't even do much of the setup like you can those markdown files where you can give it enough that more information. So you can give it an idea of the here is the main user flows within the within the app like I didn't give it any of that and it's still got pretty close to what I was looking for I was like okay. If I if like if I took the time and gave you here act flow. I'd say could actually be pretty accurate. Yeah so again.
+20:09 Interviewee #4: That's because we don't know that stuff you know advent of pneumon. You have to
+20:12 Host: yeah
+20:16 Interviewee #4: rather be getting stuck into you know code and problems and all that but the Apple
+20:20 Host: I suppose that's the you know the innovation kind of the attraction of it as well is going to get them to tinker around when things like that but
+20:28 Interviewee #4: and stuff
+20:29 Host: Yep, rice runs the last three so first ones around you so Square do you think the most and least potential for Jenny I to connect to help a tester?
+20:43 Interviewee #4: Yeah, like requirements. They were trying and there and again something now. I didn't personally get into the rotate requirements and again. It's like a second pair of voyage you know to requirements to test you know I'm making sure you're testing the right area you know coverage basically. If you could train around that so to me that was always have to Battle and testing you know implementing the test is easy, but no one no idea testing the right components. You know your testing to right way, so I need to help there would be my first technical and a large director question then
+21:21 Host: So yeah, so it was kind of where's the most potential and at least potential to help you.
+21:33 Interviewee #4: I don't know what leads to get me just to so many connections. that continue to
+21:41 Host: How's the one that pops up is just like exploratory thing or non-functional.
+21:47 Interviewee #4: Yeah, but then it's you'd have to test out. Yeah, you know I don't know it
+21:50 Host: so
+21:53 Interviewee #4: sounds very you know if I can't think of at least one then a very kind of into it.
+22:01 Host: Grant does not there's no right or wrong answers to these second one then is and we might have and again. This is where we say in the last three questions are all kind of similar some people have given pretty much the same answer so it was so what is the most significant blind spot you think that it doesn't connect currently handle the Jedi wouldn't handle in testing.
+22:26 Interviewee #4: Nations personality of blind spot If you know if it does nine times right, but the 10-time it's wrong. That's you know you can't predict that if so, it's not about 100% revealed like until I don't know the rest thing again and it's like tested itself like you know yeah and again. I don't really have a great answer for that too because mainly because I have to use it enough to get me to actually start depending on it that I didn't know it was that kind of a big drop off. You know I yeah.
+23:04 Host: The last one then if you could design the perfect AI system and again this might go back to the use case as well. What is the one gap? It would feel like currently sits empty.
+23:17 Interviewee #4: Legacy systems
+23:20 Host: Back to the so you mentioned there about the functional requirements.
+23:25 Interviewee #4: That'll be on the top level application. I'm on about down below that have been the only just probably talk about what 25 years system Jimmy and all space. I've
+23:35 Host: yeah
+23:35 Interviewee #4: worked it. You know they always have this kind of Legacy place and Detroit replacing replaced the flighting you know the Lufthansa made from and then they spent millions and he could replace that was made years ago because it's just got so complicated things like that pedach. You know that you can actually it's like people working in these companies. You know the longer. They're there. They know the crack because they get in. There is not documents that well so that to me you would be the first thing we start not to bottom and working our way up to the top. Yeah, it'll start optional we don't we don't have these problems and startups because it's more of you know they were a systems are very so a lot of our work is spent based on important Analytics system, you know dancing.
+24:24 Interviewee #4: I think that would be it. That's more specific scenario that we're in yeah, if you want to take a general generic wound and be more again requirements you know to show you like. Why your testing where you're tested on then bring it into the implementation like this wasn't always looking at is like the street stage and there you have the definition then the implementation then much are taken out the project and you know the execution and quite blinds all that like so if you want to generate components you know.
+25:02 Host: I mean funny if you're not the first person to mention them issues around Legacy systems and like you're saying like stuff is so heavily tailored for so long that it's you know don't touch it. It works. You know trying to stop jennetti
+25:14 Interviewee #4: Yeah it took.
+25:16 Host: from in tinkering with that code.
+25:18 Interviewee #4: Airlines were the best like we're in Dubai and emirates like you know when I go to to saying like there's two British lies. They were saying it takes the manual classes five times to do a broken just to get the payments. You know it's not changed and you just have to do it five times until it works. So you're all exactly like. Oh here we go so you know I think I'm replaced that to probably still have it like it's just a mess like everything's shiny on the top. You
+25:41 Interviewee #4: don't mean and it is just like whoa, I just found the 80% you have time testing these deal with at the yeah the two complicated the customer millions wink but I was in right now. Tell me that what that bad there the ones that BA try to replace theirs like just true 20 50 million and they had to stop play I think AI B try to before I did a stint near a week they tried it before but they're if you could do that Paddy Power Said they couldn't scale their database that way in a fellow showed me a pdf once that's the right show me because this what happens when you do Japan to the right like things going on forever to do so complicated and what they just they just had a great idea then to what was the Betfair I wasn't much with Betfair after I left him so pay for long said you know showing you platform. Just give us your bet and get rid of all that so that was like so that would be one if there's all unique problems aren't it are so complicated that you know you'd have to hear you have to learn the crack of each system.
+26:47 Host: You yeah, that was one of the problem when I was going to tinker on the playwright stuff my interfere with what we already had so I gave it clear instruction saying if you're creating new new files or new page objects like put them in a in a trial folder that I've created here it completely adoring and I just started editing the files. I told it not to touch. I mean it's it's
+27:10 Interviewee #4: I work with people like that. Yeah you tell you it's right and Sonia is right now. Yeah, so yeah, they be like that too like it was we started using new thing there like an internal the continued that Dave should have to catch so co-pilot change the agent policy that they were able to start pushing it back up to their system. So they introduced internal one anyway Hussein can you print this foil? Like but you can read it yeah. Yeah, I can read it like read it then stop asking me on there to kind of get used over yet. You know you know you have to know what to expect don't you to correct something you don't know that yeah.
+27:48 Host: Yeah, yeah. That's not even learning curve for for us, but learning curve for if as well. You know but
+27:58 Interviewee #4: Just going to take a few years and only before it is actually about standards or whatever expectations like I did the oil change but then yeah.
+28:06 Host: a little bit closer retirement to be less of a concerns
+28:10 Interviewee #4: They just knew version of Claude is what we use primary. We have cheap but I think it's an older version. I think that is that it's too good to release to
+28:16 Host: right
+28:20 Interviewee #4: see that we're saying the weekend.
+28:21 Host: okay
+28:22 Interviewee #4: Today they the child it on him vulnerability and like I found a load of issues to the right forgot into someone's hands.
+28:30 Host: Oh, I did see this we found a 20,000 vulnerabilities or something some.
+28:33 Interviewee #4: And then there was something about they try to an email scenario. You know where like say I was trying as an email and emails are about turn it off so started like acting up. I wanted to blackmail the same me whoever attack there in a
+28:49 Host: so
+28:50 Interviewee #4: movie. They say that you know I have the case then it might come to a point
+28:54 Host: what
+28:56 Interviewee #4: where you know to be limited watching with Jeff because they let it grow.
+29:00 Host: yeah, I did hear I did hear stories of a trying to set up preserve like it's nasty which is
+29:10 Interviewee #4: If you could hack like our fine vulnerabilities as a webinar, so I think it
+29:15 Host: yeah
+29:16 Interviewee #4: would hit a you know it could be locked down a lot like that the cost of running is another it won't be limited videos.
+29:26 Host: That was a point actually brought up in one of the last interviews was concerned that because you know what the cost of tokens are like and stuff it almost eight almost suits them to not give you the perfect answer. That's in the ballpark.
+29:36 Interviewee #4: yeah
+29:37 Host: You love a follow-up question and that's more tokens and mortal and more tokens, so it almost serves them to keep you another you know that's why they do that and how can I do this and how can I show you you know?
+29:49 Interviewee #4: They just keep me.
+29:51 Host: How about that little that Jeff mentioned? It was like it's a very good actually.
+29:56 Interviewee #4: Just we could be deeper in the end, you know. What's up goes around?
+30:05 Host: If you knew it was that accurate it would be the one ever used and then or usage. I'm just you know if the you could be mostly accurate and people have to
+30:10 Interviewee #4: Say again.
+30:16 Host: use more token to get the right answer or you could be very accurate but then you're the one everyone's gonna use so you know I don't know if they're much of a difference already. You're going to get the usage or the tokens. I'm using either way I suppose. That was that's all I had anyway. Hopefully this the last interview. I did this transcription to didn't actually record the so I'm hoping to turn my inbox. Had you enter I do any other questions for me or Anthony

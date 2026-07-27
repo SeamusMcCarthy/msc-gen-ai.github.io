@@ -1,0 +1,125 @@
+Interview300:27 Host: You're often Company C represent.
+00:28 Interviewee #3: Yeah, yeah, what Mom today my card?
+00:32 Host: Hi, I'm transcribing this call with my Tactiq AI Extension. https://tactiq.io/r/transcribing
+00:32 Host: Very good. Have you is it very hybrid or
+00:35 Interviewee #3: At 50% so it's actually perfect.
+00:38 Host: Does not about are you up around the Dublin area?
+00:40 Interviewee #3: I'm in this so it's handy enough handy enough get the training.
+00:41 Host: oh and the other Road okay even better
+00:47 Interviewee #3: Quick enough walk in but yeah, it's good to be able to work from home.
+00:51 Host: yeah, we've two days a week so I suppose not far off 50% either, but they're I mean they're very fairly flexible so even with the
+00:58 Interviewee #3: are you working while you're doing your Master's
+01:01 Host: Yeah, I'm still doing the Masters paradigm in the evening. if in hindsight made when the best idea but working for North fintech Down in
+01:11 Interviewee #3: Where you work?
+01:14 Host: Limerick
+01:15 Interviewee #3: Oh, are you best in Galway or is it just kind of okay?
+01:19 Host: I know I mean in but the I had done the edge that would setu a few years back and then put me down to graduate. They wrote this into doing the master's kind of straight after the back of it. So just have just have the dissertation after we've done all the modules so should be finished by August and I think I'll be done then, but right. I try not to keep it too long. So what the
+01:41 Interviewee #3: yeah
+01:47 Host: session today just start off with so I'm not recording audio video or just have a transcription tool running in the background here. That'll just to keep a transcript of the of the call any kind of names or company names that you gave other animals them all before using them in the paper. Just to these are all the kind of formalities. So what I'm trying to do is there's 10 questions in the interview some basically trying to map. There's a technology acceptance kind of model that was created in 2003 and it has kind of seven questions, but it's obviously pre gonna AI so I'm trying to map AI adoption to that technology acceptance model this with a couple of extra questions so straight. Have you any questions before we start in?
+02:30 Interviewee #3: No, I know you sent on the questions how to Quicks up. I'm just going to open here just so I don't forget what I'm answering well. I'm answering.
+02:36 Host: Yeah, no worse.
+02:39 Interviewee #3: all right
+02:40 Host: Yep, so yes, you probably have it there the first one is just to what extent Jenna is going to enter your daily kind of workflow or daily task.
+02:51 Interviewee #3: Extreme extent I use a constantly every day and I guess even just before this call. I'm working on some UI automation for a new feature. We're developing to an integration with another product that the company acquired and all that work is true cursor or Cloud code, and it's I'm a big game kind of proponent of AI in my work. I've been using it for the last year or so constantly and So yeah, I don't start today without opening up cursor or Claude what's the first thing it open no more email or slack or Chrome it's cursor whatever
+03:27 Host: okay Just waiting.
+03:34 Interviewee #3: whichever has the most usage.
+03:36 Host: And is it just for like code assistance or do you use it for test Jade test data generation you know test?
+03:44 Interviewee #3: Actual testing so cursor has a browser built into it and so I test through that so say I got a feature to test I like my role. I span all kinds of testing manual testing automation testing and attack the Old testing but if I was testing like functionally how to manually test the feature. It would be through cursor. I'd open the browser and cursor and have the agent open and I would click through the product and get cursor or Cloud to do the same and it would be a back and forth kind of conversation with the agent about what's on the screen and then Edge cases and and things like that and it's connected to MCP servers, so it has the context from jira and confluence and all these systems so That's kind of what I've started in the last couple of months on top of that is
+04:33 Host: okay
+04:35 Interviewee #3: the playwright automation testing as well get generated out of those test sessions.
+04:41 Host: Okay, do you use that just like we're using therapy here as well. Do you use the what is the planner generator the
+04:51 Interviewee #3: And we're not used them in production for start so we're like using like oh, you know trying it out in your local machine. So if I haven't got into it that too much no.
+05:04 Host: Yeah, we're trying to convince though. Well, I suppose we're trying to just kind of poc it out ourselves. Just to see how useful it actually is but
+05:11 Interviewee #3: Yeah, I think they're doing the same here and work that yeah.
+05:17 Host: the next next question was And I suppose the first you're asked the first we're going to go but so what's
+05:24 Interviewee #3: mmm
+05:27 Host: your what's your take on the impact of jennai on your productivity?
+05:30 Interviewee #3: yeah I mean, it's gone through the roof. It's really has especially that last six months. I'd say and that's the models have gotten better. I try and find ways to use it everywhere even through like. Project contexts using them Claude like this concept of a second brain. I don't know if you've heard about it. It's like you build up like saying the two like obsidian and I'll take it too like obsidian you pull in the entire context of the thing you're you're working on.
+06:00 Interviewee #3: The project everything in gear everything in complements into the one vault and then there you have the tire so you can ask it anything about the project.
+06:08 Host: okay
+06:09 Interviewee #3: Pull back like the relevant information so things like that I think. I think about this a lot and it reduces. What's what I well what I've heard some outlet called it this the activation or energy of starting something so before like I've done automation before. And I'm not an expert in UI automation and I always find it really difficult to start any project. It's like I'll have to figure out how this bloody thing works again. I can't remember it's been month since I've written something insulin anymore playwright, so I can't remember with cursor cloud. It's just like cursor clock every started.
+06:46 Host: yeah
+06:46 Interviewee #3: That's such a product productivity boost because you're over kind of the home of getting started and you're straight into the work.
+06:54 Host: Yeah, okay like yeah, we use Gemini James for like a much smaller context of like even for interviews here like for security, but I suppose if you could fit it an entire project context into the can see that like huge benefit like I say it has. you know much more of an awareness of
+07:13 Interviewee #3: Yeah, it's not it's not perfect. It's like it runs out of content it has like all these models have contacts limits and it gets you know you get to a point where it's diminishing returns, but as I said to get started with something it's It's yeah, unreal.
+07:28 Host: So did you to move on so a lot of the other these questions kind of tend to flow from the one nicely into the next one, so did you find when you started using that? Did you find it was much of a learning curve?
+07:41 Interviewee #3: So I started approach yeah properly a year ago with this stuff. I think we got access to cursor first and Company C or may last year. I would say and I was like straight into it. I was like give me a license for that. I've had I think most people are coming rent to like I say every company who like are really early adopters and people who are pushing back on it a little or hesitant to use not pushing back but hesitant to you that are has that earned her? I think I spent so much time with it. It's kind of hard for me to answer that question because I've spent about a year on this stuff. So in one way. It was a big learning curve, because it took me such a long time to get into a flow with it.
+08:27 Interviewee #3: But like right now. It's hard for me to look back almost because it's like second nature almost at this point.
+08:33 Host: Them what?
+08:34 Interviewee #3: I think the learning curve like people I like trying like get people to use these tools and work and stuff. I don't think there's even a learning curve. It's just That how do I get started with it? You know I think it's needing a problem to solve it. It's needing something to work on with it, but I think you have like a
+08:52 Host: yeah
+08:53 Interviewee #3: problem or something an actual goal in mind I said this to everyone you'll get like you just asked agent for help if you get stuck you know it's there to
+09:01 Host: Well, just that first.
+09:03 Interviewee #3: flatten the learning curve. I think the agent. So, but I think I think that the effort to use it is more of a oh it just feels like for people it. Just feels like a big thing but you just have to get started with it.
+09:17 Host: Yeah, do you feel as much of a like industry pressure to use it at the stage are? You know it seems like redundant question like it's almost like there's no choice at them when they you know you'd be deaf. Not to at this day, but
+09:33 Interviewee #3: I don't know if the definitely in this in this company. It's like you have to use that I've never I felt that pressure a year ago. I was a bit hesitant to use it. And because the models weren't fantastic here. Well. There were fantastic year, but they were still like hallucinating and stuff even though they still are but we were kind of pushed into using it for our support channel and Slack to get the resist both that would answer questions and I was at that point. I was pushing my I was you know as a q a I'm like like it's going to get it wrong.
+10:06 Interviewee #3: It's gone to Tel customers the wrong information and stuff like that, but my manager really was like. We have to do this and I we kind of in the back and forth it was only. You know a couple of weeks later. I started to kind of come around the idea that pressure definitely fell from the start the pressure definitely has come from the CC level suite. I would say over the last two three years long before the models could do anything good definitely it was all the world has changing even
+10:36 Host: Yep.
+10:37 Interviewee #3: when it wasn't it's only it's only now last couple of months for things to start to like catch up with that vision. I think I think if there is pressure. I think definitely the Pier stuff is starting a lot more when you see other people using it you're like oh, I'm gonna be falling behind if I don't.
+10:55 Host: Yeah, yeah.
+10:56 Interviewee #3: Don't as well.
+10:57 Host: The thing yeah that was the chat with a guy would last night who's strongly believed initially was absolute Marketing driven like we have to be we have to
+11:06 Interviewee #3: yeah
+11:07 Host: be seen to be using this you know whereas now that it's implemented people can see the value of it and now it's now. It's like you know we're not when I'm step back from this we're you know were were heavily invested in using AI now for the you know for real reasons rather than
+11:21 Interviewee #3: Yeah, people have to see that the use of it.
+11:24 Host: Yeah, and yeah, so then the next one then is the so what role do you think the organization support plays in kind of allowing testers to kind of started up doing this into their instead of processes. like you think I suppose that someone's just couldn't off and pick it up themselves or do the need the or should the organization be driving my policy or
+11:48 Interviewee #3: I think it should be from the organization and I'm I work on a learning product here and work there, so I'm very much in the learning space and big believer in big believer in how AI can improve learning outcomes for people but You still need that I think you still need that structured here is a document that we've created from all the learnings from all the people who've been using it. We have that Company C. I helped build that it's like here is how you get started with it here is you know some use cases. I think that needs to come from the organization because not everyone that people learn in different ways not everyone I learned by picking up something and using it and that's fine. I'm willing to spend the time and that's some people just need here's how you use it. I think that needs to come from the organization and I think people need yeah some people need encouragement to use it some people that need time to use it. I think people need.
+12:44 Interviewee #3: Like I said the need a goal with it. They need something to to achieve with it
+12:49 Host: yeah, just a target of
+12:49 Interviewee #3: became yeah and that can cover the organization as well. I think it's like you use it for this project if it doesn't go well fair enough we'll learn from that.
+12:59 Host: Yep, okay, so what this was moving on to one of the that's what's the big issues, then it's kind of you know the the trust aspect. So what would your thoughts beyond reliability and like how far would you trust AI generated outputs?
+13:15 Interviewee #3: I've the way this conversation is going I love AI you know that like I use and everything I
+13:20 Host: That's clear.
+13:21 Interviewee #3: Still be terrified to put anything into production without going through the proper. You know testing QA getting their eyes on it security going through it before everything like it needs more of that than anything so moving faster obviously in the code generation. But I find that you still I think you guys are so viable valuable at that point removing so much faster to be able to say.
+13:49 Interviewee #3: Yeah, we're moving fast but are we like solving the right problem for our customers, are is this thing even going to work and I I've vibe called it a few things in the company internal tools. I've put them up for people to use and then I started getting hit with security alerts from security and they're like the thing you've got this vulnerability. I was like oh my god this more trouble than it's worth so it kind of took a step back from that so.
+14:14 Interviewee #3: good to know that those guardrails are still there because they're absolutely absolutely needed so
+14:19 Host: Yeah, I was like I was talking to him. There's a interview today and he's working for another fintech, but they have an ass in the same question and they have replaced they used to have separate product development and QA teams they've blurred all the the lines three notes, so they now have AI product engineers so yeah, so they have the product people who know enough about coding
+14:41 Interviewee #3: That's insane.
+14:46 Host: to make establish and then use Claude to generate all the code and then do the testing off the back of that I was like yeah, but they still have as far as much
+14:52 Interviewee #3: that's interesting I'd like to
+14:55 Host: faith as they're putting in it is still have that they would not trust it to do like a gonor go it's still needs. You know the human review aspect of like.
+15:00 Interviewee #3: Yeah, I do see that that things go more that way a blurring roles in the
+15:07 Host: yeah
+15:09 Interviewee #3: blurring of responsibilities.
+15:10 Host: They're even even wrote The Platform and infrastructure like they have it integrating the new work into pipelines and it's all that AI product engineer
+15:18 Interviewee #3: yeah
+15:20 Host: who's doing all of that just supported by cloud. I was like Jesus that's terrifying in one.
+15:26 Interviewee #3: as well also such a risk attack because
+15:32 Interviewee #3: I'm Claude are kind of entropic. There's such. They're like almost subsidizing usage at the moment. It's expensive like to run these these models.
+15:44 Host: yeah
+15:44 Interviewee #3: You'll have no choice if you're entire company runs on cloud a tropic entirely whatever you want whatever.
+15:51 Host: Yeah, you're gonna commit it.
+15:53 Interviewee #3: yeah
+15:57 Host: Right where we questions seven so how does the the innovation aspect of us did for and again? I think I know the answer already so as with that encourage you to use it or would you be hesitant? You know is this would put you off you don't have to suppose Break new ground with these tools or does that drive your curiosity?
+16:17 Interviewee #3: It definitely I'm impacted me at the start like I said a year ago. I think if you're a QA you're naturally skeptical of things like this and I would definitely did come from that that. viewpoint I think it was only again that I started using it that I saw the potential in it that I started get excited about it so um Maybe at the start I would say yeah, there was a hesitation because it's like. This is gonna break everything.
+16:50 Host: But I suppose like I said that but then when you see the innovation, I can bring
+16:53 Interviewee #3: yeah
+16:53 Host: you know prior to that. You know trust can appoint you know.
+16:57 Interviewee #3: I think it's it does the models get better as well. I think a year ago. They were good, but they were still and we were I was actually testing in it like we were launching him. Like AI learning like tutors and stuff like that and generate and dynamic learning paths and things like that and we were doing it in September and it was so not bad, but it was just there were full of hallucinations and we were even using like older models and the ones that were End at that time. So it was it was just like it was so much effort to like prompt them in the right way and they would still like make stuff up and at that point I was like this is just
+17:33 Host: yeah
+17:37 Interviewee #3: you couldn't put this in like to production. You couldn't do anything with this. This is going to sat us back so much but as the models get better. That seems to be less of a problem and I think it makes me more inclined to use them and to see how they can benefit customers and production.
+17:58 Host: like a So then so just have the glasses these three were kind of the tactile at the end for. Trying to fit my work into the existing model so from a software development point of view. Where do you see them the most and least potential for a tester to get you know get use of using AI
+18:21 Interviewee #3: Actually had the most is in like coding is in like creating automation and a testers are have the domain knowledge. They may not have technical skills to write automation but AI but if you have the domain knowledge. That's the thing that AI can't build for you. You know so as a tester as a QA you're using the product every day you have you know how the product works if you have that you and you have Claude you now can build automation because you know what automate and you know the right thing to automate and you know what not automate so I think the most potential is in yeah actually take those skills and and coding and the least potential I think is.
+19:08 Interviewee #3: the kind of the stuff that doesn't really appear on your job description which is Judgment and intuition and knowing when something just doesn't feel right annoying where to kind of Focus on in a product when you've got a new feature, just having that intuition. It's not something that AI has.
+19:27 Host: Yeah, that's the mentioned the paper the situational awareness that was one of
+19:32 Interviewee #3: yeah
+19:33 Host: the next one. It's it's pretty much the same question know that I'm looking at again. So it's like the what you think the most significant blind spot for jennao is but it was that's the Probably overlap with the least potential.
+19:48 Interviewee #3: Yeah, blind spots or our tasks. Yeah, well, you could also say like I think. Such an important job are part of being a QA is communications skills and like being part of team collaboration and stuff like that. Obviously AI is not gonna help you with that and that's such an important part.
+20:06 Host: Yep.
+20:12 Interviewee #3: yeah But yeah same again. It's kind of the as he said it's that it's as you said situation there awareness demand knowledge. Can help you with the repetitive stuff the it can help you get the kind of domain knowledge, if it has the context you can use like a thinking partner.
+20:33 Host: Yep.
+20:33 Interviewee #3: But I can't replace that completely obviously.
+20:39 Host: Last one then if you could design the perfect AI assistant, what's the one gap that it would feel that you currently have.
+20:48 Interviewee #3: I don't know it's very technical one but more the bigger context just It comes back candidate domain knowledge and that idea of evolved of the context of all the project I think if you had like all the context of a project in the repo if you had a browser with an agent and you paired with it on testing something. I think that would be the perfect tool so you'd be bringing your judgment and your intuition, but you'd have all this like knowledge that you just pull up straight away from from different areas of the product. So I think that would be perfect that's what cursor is kind of like for me but not it wasn't designed for that.
+21:25 Host: Yeah, it's funny that it's been a surprising number of 37 similar answers to that question. It's all it's been about if we could get if we could give it functional requirements and then it could tell us almost like functional requirement coverage rather than cold coverage because you know you can you can get cold covers with the code isn't testing other requirements. It's means nothing but yeah, but three or four people have kind of said the same kind of thing if we could find some kind of way that the AI could tell us yeah, you know what your testing covers everything that was asked for so it's a yeah. It's interesting.
+22:00 Host: Yeah, that was the pretty short last the questions. Yeah, that was that I had I
+22:03 Interviewee #3: Yeah, look.
+22:06 Host: do anything any follow-up comments or anything else you wanted to.
+22:10 Interviewee #3: no, not all just better look to you and
+22:13 Host: And just want to say and I've very much appreciate you taking the time to do
+22:17 Interviewee #3: Is it unfortunately reading it you'll have to send it out.
+22:17 Host: this. I really make a note it'll be August or September but I'm a dominant but yeah,
+22:27 Interviewee #3: to surprise great
+22:28 Host: I'm trying to throw them words. All right, I won't keep you. Thanks again.
+22:35 Interviewee #3: And later bye.
+  

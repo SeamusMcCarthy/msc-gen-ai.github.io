@@ -1,0 +1,190 @@
+03:35 Host: I already have that blurb. Yeah go for join us down the first off so to what extent has AI entered your daily tasks.
+03:42 Participant 2: Yeah, yeah, so yeah, it entered my daily life very quickly. It's the first time ever used this was working in Company B and I use it all the time now. I hadn't used it before because it wasn't really as trendy in previous jobs at the time. I was doing those jobs and then there was probably limitations around if you're allowed and all this sort of stuff as well, so there is that which not use it all the time. It's part of most tests. I do even if it's just cross checking bits and pieces are right in test cases right in books review and stories sometimes understanding Source Code White's failing. Oh that sort of stuff so.
+04:19 Participant 2: It's kind of nearly fully integrated into my daily workflow crap them after hitting some.
+04:43 Host: So for the second one then so what what do you reckon? what is the overall impact it can have on your productivity as
+04:53 Participant 2: I think it speeds off a lot of the admin test more so from from what I've learned from it. Anyway. I don't necessarily trust us to do a lot more of the difficult store for this to I still like cross checking what it does put just into as I said like in test cases and stuff if you can spit out test cases for a story within five minutes compared to having to go through like right.
+05:12 Participant 2: Previously I would have done it by maybe having a spreadsheet or something or important stuff into I think it was test rails. I would have used previously but like if you can have a decent baseline for like setters test for a story within
+05:27 Participant 2: five minutes that's an awful. Lot faster. You've often I've often seen people spend hours. Do that sort of thing so massively speeds up. And then book reports like he could spend a long time right in the book report quite often. Where's I generally just give a guideline of the details or
+05:40 Host: Yep.
+05:44 Participant 2: whatever it is into something like Gemini and then. You know tweak it after the fact if it's hallucinated. I've got some context wrong, but it gives you the basis of what's wrong and the format is structure, so I find that like you know you have a program within five minutes as well including the tweaking so till like it's just stuff like that. It's just kind of cuts. I think between everything couple hours off any day.
+06:07 Host: That's what the fifth sentence the time you the time you lose god. No try again.
+06:08 Participant 2: Especially the days where you're creating a lot of books.
+06:16 Host: No, that's not quite.
+06:18 Participant 2: There is that too but I tend to not even bother with that anymore and just use kind of the first pass and then tweak it beyond that because he spent less time
+06:27 Host: Yep.
+06:28 Participant 2: or maybe maybe once or twice. Just say no you've completely ramped up context if it goes down one completely different routes you just send it to other direction and say no no actually you've missed interpretable. I said actually this is what's happening because of xyz and then it tends to be relatively useful.
+06:45 Host: I should just over this thing a question is blocking the transcripts as what I make sure. This is our chronic seems to be okay. I just did my what happened what happened, but a new show or just last year lost the transcript.
+06:56 Participant 2: Is the record now right?
+06:58 Host: Seems to be it's kind of a actually is there. Not funny yeah like you're gonna get now so here cook the questions so third question did you find it as much of a learning curve or do you?
+07:19 Participant 2: I choose like to check GPT and stuff a bit before so you're kind of used to flow you kind of get into with having to reprant it and guide it and kind of set up some guardrails, so no not really it's like having a conversations with something just type in back and forth so I don't think there is much to learn as maybe Identifying this pitfalls would be kind of what you learn more so than for
+07:43 Host: Yeah, yeah.
+07:44 Participant 2: learning when to trust it and when not to trust it. I say that's probably the biggest learning curve.
+07:48 Host: I suppose to still lots of scope there for the integrated more. I'm trying to
+07:52 Participant 2: yeah
+07:53 Host: keep this in such a way that it's not terribly obvious though. We were closely together. Yeah, but you know but like you know if we were looking at agent AI or you know some of the some of the usages in the other interviews like where are
+08:02 Participant 2: hmm
+08:05 Host: what we're using for isn't even scratch on the surface about some of these like.
+08:09 Participant 2: Oh totally, yeah, I know I think there's definitely some gaps in how we use this and how we could use or between what's possible with it and what we do, but like just based on my experience. This is the only really experience I have a views and AI and a professional context so
+08:24 Host: What are we up to question four so how much do you think industry trends are peer pressure can lead pressure to adopt it?
+08:33 Participant 2: I think it's probably the main reason has been adopters because if you can't go on LinkedIn without seeing you know 80% of posts been about AI doing this that in the other whether it's like it can do these different tasks. It's going to replace this type of job. It's going to whatever it is so I think there is peer pressure on it and it's really only organizations that banish this probably.
+08:55 Participant 2: You know for I don't know is it legal reasons things like that. It might be compliance related dependent on the type of industry, but yeah, I think it's a
+09:04 Host: It's a funny question because this so there was this technology acceptance model
+09:05 Participant 2: trendy thing to people with no.
+09:11 Host: from back of the early 2000s and social influence was one of the questions around just you know what a matte or you know are the pressure to take on a new technology, but it's almost like you've no choice like I I was fear of this question is actually out of date or not really suitable for AI because like there's no choice. You can't not like even if you know even if the resource
+09:33 Participant 2: yeah
+09:37 Host: Media pressure or something elements kind of saying don't adapters. Thank you. You're going to behind out a competitors. If you don't you have.
+09:43 Participant 2: Oh yeah, and like in terms of Keeping up like with the job market or keeping your skills up to date. It's you have to yeah absolutely have to be using it
+09:50 Host: yeah
+09:52 Participant 2: now. Whether that continues and as who knows like it's it's very hard thing to judge, but I'd imagine it will.
+09:59 Host: but it's almost like it's not even you as well Harry Potter It's not it's almost not even a trend at the moment. It's just it's already adopted. Everyone's already using it so you just
+10:09 Participant 2: Oh yeah, yeah, it's it's nearly it's it's like Java you know it's everywhere.
+10:17 Host: Um yeah because the way I was I was looking I was like this like I said this is a model from the early 2000s but it wasn't geared up but it wasn't written by AI in mind so then there was I think was from medical devices that expand the model with like three extra points and when I looked at as I got that that's actually that's more suitable to AI it was a bot by questions that about the social influence. It was like you know that's almost a defunct question now, so that's
+10:43 Participant 2: yeah
+10:46 Host: gonna we have so it's kind of is that where my dad is going to end up a little we like most of the previous model with the new bits and then take out one or two other things that's more me speaking about right. We were up to.
+10:53 Participant 2: yeah four
+11:02 Host: Industry, yeah, so what role do you think organizations support should play in whether tester uses? Do you think there should be this was you know it's just policy or documented support document the training time to learn.
+11:19 Participant 2: It's all important, but it started the policy like being allowed to use this is the number one or you know to might be limitations of what ones you can use or what companies are about different models or whatever training might be
+11:33 Participant 2: necessary depending on people kind of tend to use the day-to-day outside of the professional lives anyway, so people would have some experience of how it works. So they could potentially see how it would fit into the role or make the role a bit easier or Yeah, I don't really know obviously beyond that I'd like. as a training Yeah, maybe use cases around how you might use it could kind of spark.
+12:01 Host: It's been a hard question. I've had a few very responses to some of kind of said that yeah, you know we like that. You need to know the boundaries what you can and can't do other people said it's so new there so new for some companies.
+12:08 Participant 2: yeah
+12:12 Host: They're probably aren't there was probably using enough you know use the Java in order to you know inform a massive. You know brochure of here as I here's all the different things we use a far you know so as I can.
+12:23 Participant 2: yeah Oh, no, I think it's ever evolving quite quickly like it could change week to week but people end up seeing as is useful for like certainly it could end up writing every story for example like no maybe that's not a good idea, but it's
+12:37 Host: yeah
+12:39 Participant 2: something that could be a doctor quite quickly and it would just to change the complete way that you use it in an organization.
+12:45 Host: I've won as well were that kind of the company. It's I think there'd been a marketing pitch and it was all you know use this tools to as amazing and the did and so all the staff are told yeah, this is the two we're going to go with you this I'm running about a fortnight. They came back and was like we did not realize the number of tokens and the cost to tokens for level is kind of you
+13:04 Participant 2: Yeah, yeah.
+13:06 Host: know notion and I was a guess that we're rolling that back. We're going to go as we just can't whatever whatever kind of pricing model there were and the usage levels was like we can't we can't take that it so let's say it can change you
+13:19 Participant 2: yeah
+13:21 Host: know what's that? What's the real world bites? This was it can make an alternate very quickly but
+13:25 Participant 2: yeah
+13:27 Host: Uh cool, we're touched on this one then a couple of minutes ago so primary thoughts regarding reliability and security of AI generated outputs.
+13:36 Participant 2: I think people are still needed to verify this they can trust it's output human intervention intuition is probably one of the most important things like I've I can't think of any examples, but there's been plenty of use cases. I've seen over the last few months where you know some quarters written push to production and I think I actually happen to see one today where it was like it introduced a 0% or 100% discount on products for company just it was pushed a production in the chord. So then every sale was for zero dollars for like 24 hours or you know there's just things like that so I think guardrails and human intervention are still massively required so in terms of my trust it I still want to double check quite a lot of what it does.
+14:17 Host: Think there's a line which you think that what would be what what would you trust it to do and from what point like would? Like when the examples of when the papers I was using in the literature review was allowing AI to do look at the polar request and decide which tests need to be executed. So would you trust AI for something like?
+14:41 Participant 2: No, I don't I don't think so no. Not on my experience that based on my experience anyway like there might be different models that are better that than ones I've used but like currently I would say enough.
+14:52 Host: Yeah, because it was it like that example actually went beyond that even two because the so it's selected a test to run around the test check the results and made the go and I go decision on its own.
+15:03 Participant 2: including like line byline review the code and the changes and trying to address the potential impact of what they were and
+15:10 Host: This is the situation wearing this issue it that you know would put that would
+15:14 Participant 2: yeah
+15:16 Host: probably keep us in jobs for what?
+15:17 Participant 2: Yeah, no, I really yeah. I wouldn't trust it at all. Maybe like well. Let's suppose there's tools out there for Coke coverage and things like that anyway, so it's probably not even necessary to use AI for that so like no I wouldn't bless at all.
+15:34 Host: Okay, so how does the innovation aspect of AI does that appeal to you or do you find that you know the it's all such a black box mysteries? Is it intimidating or are you you know encourage the users because of all these new opportunities and new Plus
+15:51 Participant 2: yeah, no, I've been encouraged users and I'm actually keen to learn a lot more about it and about actually use cases where I could find it useful like this probably limited opportunity at times for us to do it at the moment but like It is something like in the future. I would not mind doing some sort of masters in AI and data Analytics just to learn something as the last time. I would have done any formal training around AI would have been like machine learning models in college like to go to 10 years ago. So obviously the Landscape has changed massively since then this kind of
+16:23 Host: Yep.
+16:24 Participant 2: Yeah, it's probably no her near even the same thing since then.
+16:27 Host: As an aside I did when I was speaking to Christopher that I again obviously the story but when we were talking he was like you know how you happy how things go
+16:32 Participant 2: Yeah, yeah.
+16:35 Host: and I was like nobody little more manual than you know then I'd plan for when I signed on and I'm sure to say for you, but I did say that like if we can get you know if Samsung accepts and we get another one in and we can share the workload a bit you know it will give us more time to innovate and I think I said I think that's the thing that kind of keep people here is if they get a chance to you know I want to go play with something you know and he was very much on board for
+16:58 Participant 2: Yeah, oh totally yeah, yeah.
+17:01 Host: that. He was a guy. He was a good like we have to kind of keep up it would be great if we can start innovating and you know maybe a bit more collaboration with the guys across the hall the science team. He was very in favor of that, so hopefully like I say Once the kind of three projects of has an MVP and they've settled down a bit. We will have a bit more time to dig into that kind of stuff so.
+17:22 Participant 2: I know it will be great and fairness like it. We do get limited time for now so
+17:25 Host: yeah Yeah, and I've kind of mentioned a couple of people I was about that. You know we need we need kind of learning time of the week. We can't just spend 37 and a half 40 hours whatever like just constantly bashing away tests that we not just devs as well people need to be given time for growth so um yeah, so I set it to
+17:38 Participant 2: yeah yeah
+17:44 Host: kind of Adam said it to Sinead so I don't know if it go anywhere but if we don't ask we don't get so right back to this thing.
+17:50 Participant 2: exactly
+17:53 Host: Um okay so looking at the sdlc. So where do you see for you the most potential for it to help and what areas do you think it is the real the can at least benefit for you?
+18:06 Participant 2: I suppose right well. I don't have to write stories myself, but like that is a good place. It would kind of generate a good starting point for at least story definitions test cases, and they're probably the main areas it as used for me. I don't like when asteroid code. I think it's a good thing to use as the tool to understand why a problems happen. So you can give to snippet a code and it is I found a very useful in loads of cases where you can be it would be like oh you're using transactional method and that can lead to a race condition because whatever is happening, but under the hood so it is useful for debugging. I guess so if helps kind of create very well informed book reports in that sense so I think yeah, it's kind of just a tool for augmenting information you already have I think
+18:55 Host: At least least benefit, where are our area you think it kind of offers. Least value maybe you don't take away the phrase that that doesn't just gonna be
+19:04 Participant 2: Uh yeah, I mean like I suppose actually implementing like it's it's good for
+19:04 Host: carb.
+19:08 Participant 2: snippets of cold, but like beyond this. I don't like it right in a solution or an entire solution. I think is probably where I find at least Gemini to be at least competent.
+19:21 Host: yeah
+19:22 Participant 2: As well other things kind of as an aside. It's kinda day today, but I suppose things like performance review documents and things like that. It's very useful for like building out a document when you have kind of the main points mapped out which you just want to you know build it out a bit more entirely.
+19:36 Host: Yeah, but again. admin side of things rather than
+19:40 Participant 2: Yeah, yeah, no it's basically a lot of yeah. No it is really admined stuff for you know you could spend like those sort of things do take a long time to do manually so it will save an awful time when you do have that as a tool to help could download the time you've been doing that so.
+19:54 Host: With the code is again. Just the context that given the fact that if it isn't an incored editor and it doesn't have access to the base if you're just giving it
+20:06 Participant 2: yeah
+20:08 Host: like here's just a method and it has no other way everything around it. I wonder
+20:10 Participant 2: yeah
+20:12 Host: is that limiting the
+20:14 Participant 2: Oh, I say more definitely but I haven't used it in the context for ace has full context so I don't know how good it is as doing that so I I imagine it's
+20:22 Host: Yeah, we used we had yeah, we call pilot in the previous comment that we were in
+20:24 Participant 2: probably much better once it has the context and they can actually identify the flows and where to say messages are coming in from and what it does before it gets to the method that you're asking about her.
+20:36 Host: but we weren't there very long just we are left the yeah. I've no real
+20:43 Participant 2: yeah
+20:46 Host: experience for that myself, but it will be good. There was talk of it in Company B but died down again the world. I think they were looking at something but
+20:51 Participant 2: okay Yeah, it just take I think it was just taking last it would take a bit of time for me to trust it.
+21:02 Host: Yeah, yeah, but I think yeah it says I think we'll probably try and use a bit more if it was just like stared. I didn't have to keep hopping out. You know out of intellij into you know.
+21:13 Participant 2: Yeah, I know if it was something was plugged insight to the test automation suite or something and you're like oh okay. This is the best friend that we have here. Can you please maybe add some Blind spots? I had.
+21:23 Host: Yeah are even with the like the playwright MCP stuff like if we can or talk or
+21:25 Participant 2: Or clean it up. yeah
+21:31 Host: just get the tests into the same Repo and there was a way in the planner thing as well. You actually like you. Just didn't reply English just write The Flows
+21:40 Participant 2: okay
+21:41 Host: You just give it the kind of overall context of what the gradu just trying to do and the recognizing the more you the more you can give it the more accurate. It'll be because it'll do its best to kind of follow your focus, but I found was it was from I was trying to run or write some based test to kept stumbling into the aml code. So even though it was my I think my my case is were like Company B
+21:57 Participant 2: okay, yeah
+22:01 Host: Dash aml. As if that's that's not a thing but you know it was obviously just tripping over so 'cause they couldn't separate that you know the two areas for as if you had you know there's a credit risk flow and there's an aml flow and explain and given it at a year of the suppose the rough structure of the detail pages. You
+22:22 Host: know the concept of a transaction versus. Is impress you know? I'm just curious.
+22:28 Participant 2: There is a kind of a thought I have there around that is like would you spend as much time tweaking us and making us understand the context and reviewing what is the output like over time? Yeah, maybe that would disappear and then it would just work but you could be you could be a month kind of back and forth here and there when you have time to be tweaking us to before it actually becomes something that outputs and useful.
+22:52 Host: Yeah, I suppose there is the kind of do you spend it, but I was thinking like even if you spent a day on that I'm documenting really well, because there's
+22:56 Participant 2: Yeah, yeah.
+23:01 Host: there's other parts like this three does it the three phases like a guide for each of the three phases so the first one is just here's what your system is the
+23:08 Participant 2: okay
+23:11 Host: second one then is like how you kind of structure your your test or how you want the how you want is to structures the tests to create and then goes like guidelines for a core generation so like page object model and here's what is
+23:22 Participant 2: Yeah, yeah.
+23:23 Host: that so like you could you know spend a couple of days maybe filling them out, but I suppose if that's you only do that once and you reap the benefit of it, then the hallway down the line.
+23:35 Participant 2: yeah, oh, no, that does definitely worth it and I suppose there's other context you could easily give it that we probably could have like uml diagrams and stuff so to understand where the certain thing you're trying to automate is fitting into the system and
+23:49 Host: It like it's just getting the time to figure out. We know how are you going? How
+23:54 Participant 2: yeah
+23:55 Host: far you can push it but hopefully if we do get somebody learning time the
+23:56 Participant 2: yeah
+23:59 Host: dedicated and honored learning time we get a chance to kind of play around with it. Yeah, that's very autopic two questions. That's so in your opinion. What are the most significant blind spots or tasks that is currently can't handle in.
+24:15 Participant 2: I don't know if there's anything that. Is definitely can't handle.
+24:21 Host: Exploratory testing was one like pumped up quite a bit.
+24:23 Participant 2: Oh yeah, yeah, I know that that is what yeah okay fair enough that human intuition and actually I suppose you I test and to an extent maybe I've not seen it. I've seen a dream of contraction. I gave it a screenshot about things saying such and such a thing is wrong and it found something else that it suggests it was wrong, but was nowhere near it and it was absolutely fine so You know I still think sanity check and manual exploratory testing is it's not going to replace that. I don't think it has the it'll never have the context or the domain knowledge or not never but it for my experience currently doesn't or it would take a while for it to build that up.
+25:00 Host: Yep.
+25:01 Participant 2: Because even if it new record-based or something like that the domain knowledge of how the business case is something that's completely different again. So that's you know that's an awful. Lot of knowledge. It'll have to. Have before issue could spit out something useful around exploratory system.
+25:15 Host: Yep. I'm not performance testing was mentioned again, but I couldn't see where you couldn't have an agent just perform or performance testing in another agent. You know assessment results and
+25:26 Participant 2: Yeah, yeah, I don't think it's that time consumer enough to bother like.
+25:27 Host: It's from. Yeah, we're supposed.
+25:33 Participant 2: The depending how many API end points are trying to test but I know for a couple like emails or stuff find this two or three different endpoints you're right the Script you just run it loads of times.
+25:45 Host: okay
+25:46 Participant 2: like There isn't much to it. I don't think to be any real benefit of AI there unless like understand how to get into pipelin or something maybe.
+25:55 Host: Yeah, it was curious when it was it's just the fact that was mentioned. I think was mentioned twice and two entries as like non-functional was mentioned in the sense of you know like accessibility reviews that it doesn't tend to be greater those the expire. Obviously needs a an element of imagination as well. Yeah
+26:14 Participant 2: yeah
+26:16 Host: performance was mentioned the thing about again was like if you just have the scripts I can't see why it couldn't.
+26:24 Participant 2: Yeah, I suppose yeah. Exploratory is the main one just can't replace because that is like that's built with experience we can go to that like it is how and why software fails not you know. It needs a lot of context.
+26:39 Host: Last one then so if you could design the perfect assistant.
+26:44 Participant 2: This is nice struggle tuition. He was thinking about this that no idea do my job. No.
+26:53 Host: preservation
+26:55 Participant 2: Yeah, there is a little bit.
+26:59 Host: One topic that was mentioned a couple times was the and I think maybe even said it didn't work was the functional coverage. So you have the and you can do chord coverage, but if you've missed one of the
+27:07 Participant 2: yeah
+27:10 Host: requirements in the code, let's cover the code and everything's 100% It means
+27:12 Participant 2: yeah
+27:16 Host: not that if you've missed requirement so
+27:18 Participant 2: I know I coach me yeah.
+27:20 Host: a couple of people there was something that could Translate the user story requirements down to the Through the go to the test and go yeah, we've got everything.
+27:31 Participant 2: Yeah, no that would actually be amazing because then you know there could be just one rogue exceptions criteria that just last over this is like. Oh, but it's in the case. There's three you know an API call times out. We want to do this thing where we try after X seconds and it can analyze the code glow based
+27:46 Host: yeah
+27:48 Participant 2: on those sort of things so that that would be unreal actually the idea is plenty
+27:52 Host: So if you look at it.
+27:53 Participant 2: of scenarios where I would could have done with that.
+27:55 Host: I feel like I've lived you today together.
+27:57 Participant 2: Yeah, I know but no but to do. It's a good point because that might I was just like I don't know it's because the perfect agent. I kind of have several different gems that do specific small bits and pieces admin at the moment so
+28:09 Host: Yeah, after I mean.
+28:10 Participant 2: But would that be more useful for developer though, that's going to do the thing like. our spirit of a github workflow
+28:19 Host: Is there anyone that wouldn't find it would like for product would be that yeah,
+28:21 Participant 2: Oh, no, yeah, but I mean yeah.
+28:23 Host: I mean they've checked. It's checked all the coverage and everything looks good looking. I don't think does anyone who would wouldn't benefit really.
+28:30 Participant 2: yeah, there is still a element of
+28:34 Host: yeah
+28:34 Participant 2: Do I trust it has actually?
+28:37 Host: yeah, but that's the
+28:37 Participant 2: Identified everything.
+28:41 Host: Island of the two he was he said he was there was the guy drawing so he was in something like obsidian, so basically the entire project sort of knowledge into
+28:47 Participant 2: Yes, yeah, yeah.
+28:51 Host: a context and then all of their AI ran within that so I suppose if you've given it. You know every year story every confluence page every figment design. And and it has all that I suppose your chances of. It understanding the ask who's a bit better so.
+29:10 Participant 2: yeah But it's still think I'd like to review is output or what it says identified just I don't know.
+29:18 Host: your reminder of Will Smith
+29:19 Participant 2: Inherently inherent like a trust and everything I'm here to find I'm here to find the failures so you know.
+29:29 Host: But that extra fun enough that came up in some interviews next to your reviews as well as that you know it's like qas are almost bred to be distrustful because
+29:37 Participant 2: yeah
+29:37 Host: we can we can't just assume you know.
+29:41 Participant 2: That's much of that, so the job is going to kind of influence my view on it. Yeah.
+29:45 Host: I must make a note actually include that typically over right.
+29:48 Participant 2: yeah But we are testing so we're going to test if we're good to assume. It's not going to work always so it is about finding those kind of corner case or maybe not corner cases.
+30:03 Host: Oh, no, I look at as like across the board and again. I ripped this bit over but across the board every single person had said they would not trust as to make a gun for like a release.
+30:15 Participant 2: oh, yeah, I wouldn't even
+
+30:54 Participant 2: I think the elementary human reveal exists for a while yet. fingers Cross
+
+  
